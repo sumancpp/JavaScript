@@ -8,7 +8,8 @@ const age = 21;
 
 */
 
-//console.log(`My name is ${name} and my age is ${age}`);// This is new method and this is called 'String interpolation'.
+//console.log(`My name is ${name} and my age is ${age}`);
+// This is new method and this is called 'String interpolation'.
 
 
 const gameName = new String('Suman-in-Hostel');
