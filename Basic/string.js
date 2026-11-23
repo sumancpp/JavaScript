@@ -1,5 +1,5 @@
 const name = "Suman";
-const age = 21;
+const age = 22;
 
 /* console.log(name + age);
  console.log("My name is " + name + " and my age is " + age);
