@@ -15,6 +15,7 @@ This is same as 'concat' process.Most of the cases we use it.Because it can add 
 
 
 const Array = [1, 2, 3,[4, 5], 6, [7, [8, 9]]];
+
 console.log(Array.flat(Infinity));
 'flat' gives a single array. 
 
