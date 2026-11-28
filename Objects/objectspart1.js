@@ -10,7 +10,7 @@ const jsUser = {
     [sym] : "my&", //This is the way to define symbol as  key value in obj , otherwisw it return string as a datatype.
     age : 21,
     location : "Kolkata",
-    email : "Suman@js.com",
+    email : "Suman123@js.com",
     isLoggedIn : false,
     lastLoggedInDays : ["sunday", "tuesday"],
 }
