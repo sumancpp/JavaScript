@@ -1,5 +1,5 @@
 const first_year = ["Suman", "Akash", "Mehfooz"];
-const second_year = ["Sohail", "janababu", "Jahir"];
+const second_year = ["Sohail", "Saumyadip", "Jahir"];
 
 first_year.push(second_year);
 console.log(first_year);
