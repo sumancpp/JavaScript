@@ -34,7 +34,6 @@ let someDate = new Date();
 let zeroDate = someDate.toLocaleString('default',{
    weekday: "long",
 })
-
 console.log(zeroDate);
 
 
